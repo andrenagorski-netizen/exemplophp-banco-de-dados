@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Cadastro</title>
+    <!-- Link para o arquivo CSS externo que define a aparência da página -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Cadastro de Informações Pessoais</h2>
+        
+        <!-- O formulário envia os dados para 'insert-clientes.php' usando o método POST -->
+        <!-- POST é mais seguro e adequado para enviar dados que alteram o banco de dados -->
+        <form action="insert-clientes.php" method="POST">
+            
+            <!-- Campo para o nome do cliente -->
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nm_nome" required>
+
+            <!-- Campo para o endereço -->
+            <label for="endereco">Endereço:</label>
+            <input type="text" id="endereco" name="ds_endereco" required>
+
+            <!-- Campo para o telefone (tipo 'tel' para teclados numéricos em celulares) -->
+            <label for="telefone">Telefone:</label>
+            <input type="tel" id="telefone" name="nr_telefone" required>
+
+            <!-- Campo para o e-mail (validação automática do formato pelo navegador) -->
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="ds_email" required>
+
+            <!-- Checkbox para o estado civil -->
+            <div class="checkbox">
+                <input type="checkbox" id="estado_civil" name="ds_estcivil">
+                <label for="estado_civil">Casado(a)?</label>
+            </div>
+
+            <!-- Botão que submete o formulário -->
+            <button type="submit">Confirmar Cadastro</button>
+        </form>
+    </div>
+  
+</body>
+</html>
+
